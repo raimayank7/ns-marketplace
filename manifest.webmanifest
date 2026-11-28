@@ -2,7 +2,7 @@
  "id": "/",
  "name": "Nivesh Sahayak Marketplace Payout Check",
  "short_name": "NS Marketplace Payout Check",
- "description": "Free marketplace payout reconciliation: orders, returns, fees, TCS and TDS",
+ "description": "Free GSTR-1 figures, TCS check and payout match from Amazon, Flipkart and Meesho reports",
  "start_url": "/",
  "scope": "/",
  "display": "standalone",
