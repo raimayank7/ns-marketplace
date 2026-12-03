@@ -14,7 +14,7 @@
   'use strict';
   var BK = (typeof require === 'function' && typeof module !== 'undefined') ? require('./bankcore.js') : G.NSBank;
   function num(v) { return BK.num(v); }
-  function r2(n) { return Math.round((n + Number.EPSILON) * 100) / 100; }
+  function r2(n) { return Math.round((+n + Number.EPSILON) * 100) / 100; }
   function key(s) { return String(s == null ? '' : s).trim().toLowerCase().replace(/\s+/g, ' '); }
   function s(v) { return String(v == null ? '' : v).trim(); }
 
